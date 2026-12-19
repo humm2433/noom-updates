@@ -1,14 +1,15 @@
 {
-  "latestVersion": "1.3.0",
-  "latestVersionCode": 4,
+  "latestVersion": "1.4.0",
+  "latestVersionCode": 5,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/humm2433/noom-updates/main/apk/NOOM_v1.3.0.apk",
-  "apkSize": 2091529,
-  "apkSha256": "932a9729badfdd1524c628311a7c155dd588d9de27728be5e0e121115b0fc662",
+  "apkUrl": "https://raw.githubusercontent.com/humm2433/noom-updates/main/apk/NOOM_v1.4.0.apk",
+  "apkSize": 2103883,
+  "apkSha256": "53ac39442b448a208b3ed0079ec0de8a868d7efd7f134b8a7bc5227306baaadd",
   "releaseDate": "2026-12-19",
-  "notes_ar": "• عوالم جديدة: السحب والحلوى والقمر والمجرة والعالم الملكي عبر بوابة العوالم\n• المتاجر صارت مباني داخل العالم\n• نظام إعادة الميلاد (Rebirth) مع مضاعفات دائمة\n• جودة النوم: نوم خفيف ثم عميق ثم نوم الأحلام\n• مهام جديدة وتحديث من داخل اللعبة",
-  "notes_en": "• New worlds: Cloud, Candy, Moon, Galaxy and Royal through the World Gate\n• Shops are now real buildings in the world\n• Rebirth system with permanent multipliers\n• Dream Quality: Light, Deep and Dream Sleep\n• New missions and in-game updates",
-  "mandatory": false,
+  "notes_ar": "• موسم جديد! تم تصفير التقدم لكل اللاعبين (يبقى اسمك وإعداداتك)\n• 6 عوالم بمضاعف عملات ضخم: ×1 ×3 ×10 ×35 ×125 ×500، ولكل عالم منطقة أسرّة وساحة مسابقات ومتاجر وبوابة\n• بيضة لكل عالم مع نسب واضحة وحيوانات سرية، والبيضة اللانهائية الأسطورية\n• مركز الحظ: حظ البيض وفرص النادر والأسطوري والسري والحظ الخارق والفائق\n• ألقاب وشارات إعادة الميلاد وخانات حيوانات إضافية\n• أرقام ضخمة حتى Dc وما بعدها",
+  "notes_en": "• New season! All progress has been reset (your name and settings are kept)\n• 6 worlds with huge coin multipliers: x1 x3 x10 x35 x125 x500 — each with a bed field, competition arena, shops and a gate\n• An egg in every world with clear odds and Secret Pets, plus the legendary Infinity Egg\n• Luck Center: Egg Luck, Rare / Legendary / Secret Chance, Super & Ultra Luck\n• Rebirth titles & badges and extra pet slots\n• Big numbers up to Dc and beyond",
+  "mandatory": true,
+  "resetEpoch": 1,
   "updateType": "full",
   "contentPack": null
 }
