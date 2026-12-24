@@ -10,6 +10,6 @@
   "notes_en": "• Infinite Rebirth: the first costs 1K, then requirements double (2K, 4K, 8K…) with no maximum\n• Permanent coin & sleep-power multipliers every rebirth, plus big milestones at 10, 25, 50, 100… 100K and beyond\n• New Rebirth window showing what resets and what is kept, with a progress bar and the missing amount\n• World Gate plaza in the Main World: 6 physical gates — unlock each world with coins OR rebirths (only one is needed)\n• Dream World is now the Gate 1 island (50K or 50 rebirths)\n• Exact huge numbers up to Centillion (Ce) and beyond\n• Safer saves with tamper and double-tap protection — your v1.4 progress is fully kept, no reset",
   "mandatory": false,
   "resetEpoch": 2,
-  "updateType": "full",
+  "updateType": "content",
   "contentPack": null
 }
