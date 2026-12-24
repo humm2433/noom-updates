@@ -9,7 +9,7 @@
   "notes_ar": "• إعادة ميلاد لا نهائية: الأولى بـ 1K ثم تتضاعف المتطلبات (2K، 4K، 8K…) بلا حد أقصى\n• مضاعفات دائمة للعملات وقوة النوم مع كل إعادة ميلاد، ومراحل كبرى 10 و25 و50 و100… حتى 100K وما بعدها\n• نافذة إعادة ميلاد جديدة توضح ما سيتم تصفيره وما سيبقى محفوظاً، مع شريط التقدم ومقدار النقص\n• ساحة بوابات العوالم في العالم الرئيسي: 6 بوابات ثلاثية الأبعاد، افتح كل عالم بالعملات أو بعدد إعادة الميلاد (يكفي أحدهما)\n• عالم الأحلام أصبح جزيرة البوابة الأولى (50K أو 50 إعادة ميلاد)\n• أرقام ضخمة دقيقة تماماً حتى Centillion (Ce) وما بعدها\n• حفظ آمن مع حماية من التلاعب والتكرار — تقدمك من الإصدار 1.4 محفوظ بالكامل دون تصفير",
   "notes_en": "• Infinite Rebirth: the first costs 1K, then requirements double (2K, 4K, 8K…) with no maximum\n• Permanent coin & sleep-power multipliers every rebirth, plus big milestones at 10, 25, 50, 100… 100K and beyond\n• New Rebirth window showing what resets and what is kept, with a progress bar and the missing amount\n• World Gate plaza in the Main World: 6 physical gates — unlock each world with coins OR rebirths (only one is needed)\n• Dream World is now the Gate 1 island (50K or 50 rebirths)\n• Exact huge numbers up to Centillion (Ce) and beyond\n• Safer saves with tamper and double-tap protection — your v1.4 progress is fully kept, no reset",
   "mandatory": false,
-  "resetEpoch": 1,
+  "resetEpoch": 2,
   "updateType": "full",
   "contentPack": null
 }
